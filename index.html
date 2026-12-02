@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milano Hair Estúdio | Beleza, Estilo & Bem-Estar</title>
+    <!-- Fontes do Google: Playfair Display (Elegância) e Plus Jakarta Sans (Modernidade) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Ícones (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho / Navegação -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                MILANO <span>Hair Estúdio</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">O Estúdio</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#galeria" class="nav-link">Resultados</a></li>
+                    <li><a href="#contato" class="nav-link">Localização</a></li>
+                </ul>
+                <button class="close-menu" id="close-menu"><i class="ph ph-x"></i></button>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#agendar" class="btn btn-primary">Agendar Horário</a>
+                <button class="open-menu" id="open-menu"><i class="ph ph-list"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero (Principal) -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">Experiência & Sofisticação</span>
+            <h1>Realce sua essência com quem entende da sua beleza.</h1>
+            <p>Especialistas em colorimetria, cortes visagistas e tratamentos capilares de alta performance no coração da cidade.</p>
+            <div class="hero-buttons">
+                <a href="#agendar" class="btn btn-primary">Reservar meu horário</a>
+                <a href="#servicos" class="btn btn-outline">Conhecer serviços</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="about section" id="sobre">
+        <div class="container about-grid">
+            <div class="about-image">
+                <!-- Substitua pela foto real da fachada ou equipe do salão -->
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Interior do Milano Hair Estúdio">
+                <div class="experience-card">
+                    <strong>+10</strong>
+                    <span>Anos transformando autoestimas</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <span class="section-subtitle">Sobre Nós</span>
+                <h2>Bem-vindo ao Milano Hair Estúdio</h2>
+                <p>Nascemos com o propósito de oferecer mais do que um simples atendimento: criamos um refúgio de autocuidado onde cada detalhe é pensado para você.</p>
+                <p>Nossa equipe passa por atualizações constantes nas principais tendências internacionais, utilizando apenas produtos de linha profissional para garantir a saúde e o brilho natural dos seus fios.</p>
+                <ul class="about-highlights">
+                    <li><i class="ph-fill ph-check-circle"></i> Diagnóstico capilar personalizado</li>
+                    <li><i class="ph-fill ph-check-circle"></i> Produtos de alta performance (Kérastase, Wella, L'Oréal)</li>
+                    <li><i class="ph-fill ph-check-circle"></i> Ambiente climatizado e café especial</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section class="services section bg-light" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nossas Especialidades</span>
+                <h2>Menu de Serviços</h2>
+                <p>Tratamentos exclusivos desenhados para valorizar o seu estilo único.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-scissors"></i></div>
+                    <h3>Corte & Visagismo</h3>
+                    <p>Cortes femininos e masculinos planejados de acordo com o formato do seu rosto e textura do fio.</p>
+                    <span class="price-tag">A partir de R$ 80</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-sparkle"></i></div>
+                    <h3>Mechas & Colorimetria</h3>
+                    <p>Morena iluminada, loiros saudáveis, balayage e cobertura de brancos com proteção total da fibra.</p>
+                    <span class="price-tag">Sob avaliação</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-drop"></i></div>
+                    <h3>Terapia Capilar</h3>
+                    <p>Cronograma de hidratação profunda, nutrição, reconstrução e detox do couro cabeludo.</p>
+                    <span class="price-tag">A partir de R$ 120</span>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="ph ph-crown"></i></div>
+                    <h3>Produção & Noivas</h3>
+                    <p>Penteados elaborados, escova modelada e maquiagem profissional para eventos inesquecíveis.</p>
+                    <span class="price-tag">Pacotes especiais</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Galeria (Antes e Depois / Portfólio) -->
+    <section class="gallery section" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portfólio</span>
+                <h2>Transformações Reais</h2>
+                <p>Um pouco do que acontece diariamente em nossas cadeiras.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Substitua pelas fotos reais do Instagram do cliente -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80" alt="Resultado Mechas">
+                    <div class="gallery-overlay"><span>Iluminado Natural</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80" alt="Corte Moderno">
+                    <div class="gallery-overlay"><span>Corte & Finalização</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Tratamento Capilar">
+                    <div class="gallery-overlay"><span>Brilho Espelhado</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Agendamento Rápido (Conversão para WhatsApp) -->
+    <section class="booking section bg-dark" id="agendar">
+        <div class="container booking-container">
+            <div class="booking-info">
+                <span class="section-subtitle">Agendamento Online</span>
+                <h2>Pronta para renovar seu visual?</h2>
+                <p>Preencha os dados ao lado e envie sua solicitação diretamente para o nosso WhatsApp. Nossa recepção confirmará o melhor horário para você.</p>
+                <div class="hours-box">
+                    <h4><i class="ph ph-clock"></i> Horário de Funcionamento</h4>
+                    <p>Terça a Sexta: 09h às 19h</p>
+                    <p>Sábado: 09h às 18h</p>
+                </div>
+            </div>
+
+            <form class="booking-form" id="whatsapp-form">
+                <div class="form-group">
+                    <label for="nome">Seu Nome</label>
+                    <input type="text" id="nome" placeholder="Ex: Ana Silva" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="servico">Serviço Desejado</label>
+                    <select id="servico" required>
+                        <option value="" disabled selected>Selecione uma opção</option>
+                        <option value="Corte e Escova">Corte e Escova</option>
+                        <option value="Mechas / Iluminado">Mechas / Iluminado</option>
+                        <option value="Coloração">Coloração</option>
+                        <option value="Tratamento Capilar">Tratamento Capilar</option>
+                        <option value="Penteado / Maquiagem">Penteado / Maquiagem</option>
+                        <option value="Avaliação Gratuita">Avaliação Gratuita</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dia">Preferência de Dia/Turno</label>
+                    <input type="text" id="dia" placeholder="Ex: Sábado pela manhã" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="ph ph-whatsapp-logo"></i> Solicitar via WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé e Localização -->
+    <footer class="footer" id="contato">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">MILANO <span>Hair Estúdio</span></a>
+                <p>Sua beleza elevada ao mais alto padrão de cuidado e técnica.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/milanohairstudio/?hl=pt-br" target="_blank" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://www.facebook.com/milanobycelsomendonca?locale=pt_BR" target="_blank" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="(11) 95387-0589" target="_blank" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Onde Estamos</h4>
+                <p><i class="ph ph-map-pin"></i> Rua Exemplo, 123 - Centro, Sua Cidade - SP</p>
+                <p><i class="ph ph-phone"></i> (11) 99999-9999</p>
+                <p><i class="ph ph-envelope"></i> contato@milanohairestudio.com.br</p>
+            </div>
+
+            <div class="footer-map">
+                <!-- Substitua o src pelo link de incorporação do Google Maps real do salão -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.880515201031!2d-46.625290!3d-23.686111!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQxJzEwLjAiUyA0NsKwMzcnMzEuMCJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000!5m2!1spt-BR!2sbr" 
+                    width="100%" height="160" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Milano Hair Estúdio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5511953870589?text=Olá!%20Vim%20pelo%20site%20do%20Milano%20Hair%20Estúdio%20e%20gostaria%20de%20mais%20informações." 
+       class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
