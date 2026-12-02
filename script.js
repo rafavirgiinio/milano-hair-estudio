@@ -1,55 +1,50 @@
-document.addEventListener('DOMContentLoaded', () => {
-    // 1. Efeito de scroll no Header
-    const header = document.getElementById('header');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
+// Menu Mobile (Abrir e Fechar)
+const navMenu = document.getElementById('nav-menu');
+const openMenu = document.getElementById('open-menu');
+const closeMenu = document.getElementById('close-menu');
+const navLinks = document.querySelectorAll('.nav-link');
 
-    // 2. Controle do Menu Mobile
-    const navMenu = document.getElementById('nav-menu');
-    const openMenu = document.getElementById('open-menu');
-    const closeMenu = document.getElementById('close-menu');
-    const navLinks = document.querySelectorAll('.nav-link');
-
+if (openMenu) {
     openMenu.addEventListener('click', () => {
         navMenu.classList.add('active');
     });
+}
 
+if (closeMenu) {
     closeMenu.addEventListener('click', () => {
         navMenu.classList.remove('active');
     });
+}
 
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            navMenu.classList.remove('active');
-        });
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
     });
+});
 
-    // 3. Integração do Formulário de Agendamento com o WhatsApp
-    const whatsappForm = document.getElementById('whatsapp-form');
-    
-    whatsappForm.addEventListener('submit', (e) => {
-        e.preventDefault();
+// Envio do Formulário de Agendamento para o WhatsApp
+const whatsappForm = document.getElementById('whatsapp-form');
 
-        // ALTERE AQUI O NÚMERO DO WHATSAPP DO SALÃO (com DDI 55 e DDD)
-        const telefoneSalao = '5511999999999';
+if (whatsappForm) {
+    whatsappForm.addEventListener('submit', function(e) {
+        e.preventDefault(); // Evita que a página apenas recarregue
 
+        // Captura os valores preenchidos pelo cliente
         const nome = document.getElementById('nome').value.trim();
         const servico = document.getElementById('servico').value;
         const dia = document.getElementById('dia').value.trim();
 
-        const mensagem = `Olá, equipe *Milano Hair Estúdio*! Gostaria de solicitar um agendamento:\n\n` +
-                         `*Nome:* ${nome}\n` +
-                         `*Serviço:* ${servico}\n` +
-                         `*Preferência:* ${dia}\n\n` +
-                         `Aguardo confirmação de disponibilidade!`;
+        // Número oficial do Milano Hair Estúdio (DDI + DDD + Número)
+        const telefoneSalao = '5511953870589';
 
-        const urlWhatsApp = `https://wa.me/${telefoneSalao}?text=${encodeURIComponent(mensagem)}`;
-        
+        // Monta a mensagem formatada
+        const mensagem = `Olá! Gostaria de solicitar um agendamento no *Milano Hair Estúdio*:%0A%0A` +
+                         `*Nome:* ${nome}%0A` +
+                         `*Serviço:* ${servico}%0A` +
+                         `*Preferência de Dia/Turno:* ${dia}`;
+
+        // Gera o link da API do WhatsApp e abre em uma nova aba
+        const urlWhatsApp = `https://wa.me/${telefoneSalao}?text=${mensagem}`;
         window.open(urlWhatsApp, '_blank');
     });
-});
+}
