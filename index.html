@@ -3,12 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milano Hair Estúdio | Beleza, Estilo & Bem-Estar</title>
-    <!-- Fontes do Google: Playfair Display (Elegância) e Plus Jakarta Sans (Modernidade) -->
+    <title>Milano Hair Estúdio | Beleza, Estilo & Especialistas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- Ícones (Phosphor Icons) -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -18,13 +16,14 @@
     <header class="header" id="header">
         <div class="container nav-container">
             <a href="#" class="logo">
-                <img src="images/logo.png" alt="Milano Hair Estúdio" style="height: 80px; vertical-align: middle;">
+                <img src="images/logo.png" alt="Milano Hair Estúdio">
             </a>
 
             <nav class="nav-menu" id="nav-menu">
                 <ul class="nav-list">
                     <li><a href="#inicio" class="nav-link">Início</a></li>
                     <li><a href="#sobre" class="nav-link">O Estúdio</a></li>
+                    <li><a href="#equipe" class="nav-link">Especialistas</a></li>
                     <li><a href="#servicos" class="nav-link">Serviços</a></li>
                     <li><a href="#galeria" class="nav-link">Resultados</a></li>
                     <li><a href="#contato" class="nav-link">Localização</a></li>
@@ -33,22 +32,22 @@
             </nav>
 
             <div class="nav-actions">
-                <a href="#agendar" class="btn btn-primary">Agendar Horário</a>
+                <a href="#avec-agendamento" class="btn btn-primary">Agendar Online</a>
                 <button class="open-menu" id="open-menu"><i class="ph ph-list"></i></button>
             </div>
         </div>
     </header>
 
     <!-- Seção Hero (Principal) -->
-    <section class="hero" id="inicio" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/foto3.webp') no-repeat center center/cover;">
+    <section class="hero" id="inicio">
         <div class="hero-overlay"></div>
         <div class="container hero-content">
             <span class="badge">Experiência & Sofisticação</span>
-            <h1>Realce sua essência com quem entende da sua beleza.</h1>
-            <p>Especialistas em colorimetria, cortes visagistas e tratamentos capilares de alta performance no coração de Diadema.</p>
+            <h1>Realce sua essência com especialistas dedicadas a você.</h1>
+            <p>Escolha sua profissional favorita pelo WhatsApp ou agende seu horário diretamente pelo nosso sistema online.</p>
             <div class="hero-buttons">
-                <a href="#agendar" class="btn btn-primary">Reservar meu horário</a>
-                <a href="#servicos" class="btn btn-outline">Conhecer serviços</a>
+                <a href="#equipe" class="btn btn-primary">Escolher Profissional</a>
+                <a href="#avec-agendamento" class="btn btn-outline">Agendar via Avec</a>
             </div>
         </div>
     </section>
@@ -66,10 +65,10 @@
             <div class="about-text">
                 <span class="section-subtitle">Sobre Nós</span>
                 <h2>Bem-vindo ao Milano Hair Estúdio</h2>
-                <p>Nascemos com o propósito de oferecer mais do que um simples atendimento: criamos um refúgio de autocuidado onde cada detalhe é pensado para você.</p>
-                <p>Nossa equipe passa por atualizações constantes nas principais tendências internacionais, utilizando apenas produtos de linha profissional para garantir a saúde e o brilho natural dos seus fios.</p>
+                <p>Criamos um espaço completo de beleza e bem-estar no centro de Diadema, reunindo especialistas altamente qualificadas em cabelo, unhas, podologia e estética.</p>
+                <p>Aqui você tem a liberdade de falar diretamente com a profissional que deseja ou garantir sua vaga em segundos pela nossa agenda digital.</p>
                 <ul class="about-highlights">
-                    <li><i class="ph-fill ph-check-circle"></i> Diagnóstico capilar personalizado</li>
+                    <li><i class="ph-fill ph-check-circle"></i> Atendimento personalizado por especialidade</li>
                     <li><i class="ph-fill ph-check-circle"></i> Produtos de alta performance (Kérastase, Wella, L'Oréal)</li>
                     <li><i class="ph-fill ph-check-circle"></i> Ambiente climatizado e café especial</li>
                 </ul>
@@ -77,8 +76,108 @@
         </div>
     </section>
 
+    <!-- Seção Vitrine de Profissionais (Filtro + WhatsApp Individual) -->
+    <section class="team section bg-light" id="equipe">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nossa Equipe</span>
+                <h2>Escolha sua Especialista</h2>
+                <p>Filtre pela área desejada e fale diretamente no WhatsApp da profissional.</p>
+            </div>
+
+            <!-- Botões de Filtro -->
+            <div class="team-filters" id="team-filters">
+                <button class="filter-btn active" data-filter="todos">Todas</button>
+                <button class="filter-btn" data-filter="cabelo">Cabeleireiras</button>
+                <button class="filter-btn" data-filter="unhas">Manicure & Nail</button>
+                <button class="filter-btn" data-filter="podologia">Podologia</button>
+                <button class="filter-btn" data-filter="estetica">Estética & Make</button>
+            </div>
+
+            <!-- Grid de Profissionais -->
+            <div class="team-grid" id="team-grid">
+                
+                <!-- Profissional 1 -->
+                <div class="team-card" data-category="cabelo">
+                    <div class="team-avatar">
+                        <img src="images/foto1.webp" alt="Celso Mendonça">
+                        <span class="role-badge">Hair Stylist</span>
+                    </div>
+                    <h3>Celso Mendonça</h3>
+                    <p class="team-specialty">Visagismo, Mechas & Colorimetria</p>
+                    <p class="team-bio">Especialista em loiros saudáveis, cortes modernos e transformações personalizadas.</p>
+                    <a href="https://wa.me/5511953870589?text=Olá%20Celso!%20Vi%20seu%20perfil%20no%20site%20do%20Milano%20Hair%20Estúdio%20e%20gostaria%20de%20agendar%20um%20horário." 
+                       class="btn btn-whatsapp btn-block" target="_blank">
+                        <i class="ph-fill ph-whatsapp-logo"></i> Agendar com Celso
+                    </a>
+                </div>
+
+                <!-- Profissional 2 -->
+                <div class="team-card" data-category="cabelo">
+                    <div class="team-avatar">
+                        <img src="images/foto5.webp" alt="Camila Rocha">
+                        <span class="role-badge">Cabeleireira</span>
+                    </div>
+                    <h3>Camila Rocha</h3>
+                    <p class="team-specialty">Morena Iluminada & Terapia Capilar</p>
+                    <p class="team-bio">Focada em recuperação de fios, cronograma capilar e iluminação natural.</p>
+                    <a href="https://wa.me/5511953870589?text=Olá%20Camila!%20Vi%20seu%20perfil%20no%20site%20do%20Milano%20Hair%20Estúdio%20e%20gostaria%20de%20agendar%20um%20horário." 
+                       class="btn btn-whatsapp btn-block" target="_blank">
+                        <i class="ph-fill ph-whatsapp-logo"></i> Agendar com Camila
+                    </a>
+                </div>
+
+                <!-- Profissional 3 -->
+                <div class="team-card" data-category="unhas">
+                    <div class="team-avatar">
+                        <img src="images/foto2.webp" alt="Juliana Alves">
+                        <span class="role-badge">Nail Designer</span>
+                    </div>
+                    <h3>Juliana Alves</h3>
+                    <p class="team-specialty">Alongamento em Gel, Fibra & Spa das Mãos</p>
+                    <p class="team-bio">Esmaltação em gel, blindagem e nail art delicada com acabamento natural.</p>
+                    <a href="https://wa.me/5511953870589?text=Olá%20Juliana!%20Vi%20seu%20perfil%20no%20site%20do%20Milano%20Hair%20Estúdio%20e%20gostaria%20de%20agendar%20um%20horário." 
+                       class="btn btn-whatsapp btn-block" target="_blank">
+                        <i class="ph-fill ph-whatsapp-logo"></i> Agendar com Juliana
+                    </a>
+                </div>
+
+                <!-- Profissional 4 -->
+                <div class="team-card" data-category="podologia">
+                    <div class="team-avatar">
+                        <img src="images/foto4.webp" alt="Mariana Costa">
+                        <span class="role-badge">Podóloga</span>
+                    </div>
+                    <h3>Mariana Costa</h3>
+                    <p class="team-specialty">Podologia Clínica, Reflexologia & Spa dos Pés</p>
+                    <p class="team-bio">Cuidados especializados para saúde dos pés, tratamento de unhas e hidratação profunda.</p>
+                    <a href="https://wa.me/5511953870589?text=Olá%20Mariana!%20Vi%20seu%20perfil%20no%20site%20do%20Milano%20Hair%20Estúdio%20e%20gostaria%20de%20agendar%20um%20horário." 
+                       class="btn btn-whatsapp btn-block" target="_blank">
+                        <i class="ph-fill ph-whatsapp-logo"></i> Agendar com Mariana
+                    </a>
+                </div>
+
+                <!-- Profissional 5 -->
+                <div class="team-card" data-category="estetica">
+                    <div class="team-avatar">
+                        <img src="images/foto5.webp" alt="Beatriz Lima">
+                        <span class="role-badge">Maquiadora & Designer</span>
+                    </div>
+                    <h3>Beatriz Lima</h3>
+                    <p class="team-specialty">Maquiagem Social, Noivas & Design de Sobrancelhas</p>
+                    <p class="team-bio">Produções completas para eventos, brow lamination e lash lifting.</p>
+                    <a href="https://wa.me/5511953870589?text=Olá%20Beatriz!%20Vi%20seu%20perfil%20no%20site%20do%20Milano%20Hair%20Estúdio%20e%20gostaria%20de%20agendar%20um%20horário." 
+                       class="btn btn-whatsapp btn-block" target="_blank">
+                        <i class="ph-fill ph-whatsapp-logo"></i> Agendar com Beatriz
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
     <!-- Seção Serviços -->
-    <section class="services section bg-light" id="servicos">
+    <section class="services section" id="servicos">
         <div class="container">
             <div class="section-header">
                 <span class="section-subtitle">Nossas Especialidades</span>
@@ -102,10 +201,10 @@
                 </div>
 
                 <div class="service-card">
-                    <div class="service-icon"><i class="ph ph-drop"></i></div>
-                    <h3>Terapia Capilar</h3>
-                    <p>Cronograma de hidratação profunda, nutrição, reconstrução e detox do couro cabeludo.</p>
-                    <span class="price-tag">A partir de R$ 120</span>
+                    <div class="service-icon"><i class="ph ph-hand-soap"></i></div>
+                    <h3>Manicure & Podologia</h3>
+                    <p>Alongamento de unhas, esmaltação em gel e podologia clínica para saúde e beleza completas.</p>
+                    <span class="price-tag">A partir de R$ 45</span>
                 </div>
 
                 <div class="service-card">
@@ -118,8 +217,8 @@
         </div>
     </section>
 
-    <!-- Seção Galeria (Antes e Depois / Portfólio) -->
-    <section class="gallery section" id="galeria">
+    <!-- Seção Galeria -->
+    <section class="gallery section bg-light" id="galeria">
         <div class="container">
             <div class="section-header">
                 <span class="section-subtitle">Portfólio</span>
@@ -144,21 +243,23 @@
                     <img src="images/foto5.webp" alt="Loiro Saudável">
                     <div class="gallery-overlay"><span>Loiro dos Sonhos</span></div>
                 </div>
-                 <div class="gallery-item">
-                    <img src="images/foto1.jpg" alt="Loiro Saudável">
-                    <div class="gallery-overlay"><span>Morena Iluminada</span></div>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- Seção Agendamento Rápido (Conversão para WhatsApp) -->
-    <section class="booking section bg-dark" id="agendar">
+    <!-- Seção Integração Avec + Agendamento Rápido -->
+    <section class="booking section bg-dark" id="avec-agendamento">
         <div class="container booking-container">
             <div class="booking-info">
-                <span class="section-subtitle">Agendamento Online</span>
-                <h2>Pronta para renovar seu visual?</h2>
-                <p>Preencha os dados ao lado e envie sua solicitação diretamente para o nosso WhatsApp. Nossa recepção confirmará o melhor horário para você.</p>
+                <span class="section-subtitle">Agendamento Integrado</span>
+                <h2>Prefere agendar sozinha pelo sistema?</h2>
+                <p>Utilizamos a plataforma <strong>Avec</strong> para que você visualize horários livres em tempo real, escolha o combo de serviços e reserve automaticamente 24h por dia.</p>
+                
+                <!-- Substitua o href pelo link oficial da página do salão na Avec -->
+                <a href="https://avec.app" target="_blank" class="btn btn-primary btn-avec">
+                    <i class="ph ph-calendar-check"></i> Abrir Agenda Online (Avec)
+                </a>
+
                 <div class="hours-box">
                     <h4><i class="ph ph-clock"></i> Horário de Funcionamento</h4>
                     <p>Terça a Sexta: 09h às 19h</p>
@@ -167,6 +268,9 @@
             </div>
 
             <form class="booking-form" id="whatsapp-form">
+                <h3>Ou peça ajuda à recepção</h3>
+                <p class="form-subtitle">Não sabe qual profissional escolher? Preencha abaixo e direcionamos você.</p>
+
                 <div class="form-group">
                     <label for="nome">Seu Nome</label>
                     <input type="text" id="nome" placeholder="Ex: Ana Silva" required>
@@ -178,8 +282,8 @@
                         <option value="" disabled selected>Selecione uma opção</option>
                         <option value="Corte e Escova">Corte e Escova</option>
                         <option value="Mechas / Iluminado">Mechas / Iluminado</option>
-                        <option value="Coloração">Coloração</option>
-                        <option value="Tratamento Capilar">Tratamento Capilar</option>
+                        <option value="Manicure / Alongamento">Manicure / Alongamento</option>
+                        <option value="Podologia">Podologia</option>
                         <option value="Penteado / Maquiagem">Penteado / Maquiagem</option>
                         <option value="Avaliação Gratuita">Avaliação Gratuita</option>
                     </select>
@@ -191,7 +295,7 @@
                 </div>
 
                 <button type="submit" class="btn btn-primary btn-block">
-                    <i class="ph ph-whatsapp-logo"></i> Solicitar via WhatsApp
+                    <i class="ph ph-whatsapp-logo"></i> Falar com a Recepção
                 </button>
             </form>
         </div>
@@ -201,7 +305,9 @@
     <footer class="footer" id="contato">
         <div class="container footer-grid">
             <div class="footer-brand">
-               
+                <a href="#" class="logo">
+                    <img src="images/logo.png" alt="Milano Hair Estúdio">
+                </a>
                 <p>Sua beleza elevada ao mais alto padrão de cuidado e técnica.</p>
                 <div class="social-links">
                     <a href="https://www.instagram.com/milanohairstudio/?hl=pt-br" target="_blank" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
@@ -225,7 +331,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Milano Hair Estúdio. Todos os direitos reservados.</p>
+            <p>© 2026 Milano Hair Estúdio. Todos os direitos reservados.</p>
         </div>
     </footer>
 
